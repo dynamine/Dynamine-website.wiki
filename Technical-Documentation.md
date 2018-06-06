@@ -27,6 +27,7 @@ and the following at the end:
 3.) All of our media files used in our pages are in info_site/static/info_site
 
 ### To run the website locally for testing you will need to do the following:
+First you must ensure you have access to a mongodb instance.
 1.) Ensure python is installed
 
 `choco install python3`
@@ -40,3 +41,7 @@ and the following at the end:
 3.) Run the server
 
 `python manage.py runserver`
+
+4.) Anytime you need to update the schema, run the following:
+
+`python manager.py migrate`
