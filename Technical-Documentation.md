@@ -25,9 +25,14 @@ and the following at the end:
 
 ### To run the website locally for testing you will need to do the following:
 1.) Ensure python is installed
+
 `choco install python3`
+
 `refreshenv`
 2.) Install other requirements
+
 `pip install -r requirements.txt`
+
 3.) Run the server
+
 `python manage.py runserver`
