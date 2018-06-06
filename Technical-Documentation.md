@@ -13,10 +13,13 @@
 ### Within the Dynamine website repository there are a few things to note:
 
 1.) Most all HTML pages are built off of base.html within the the templates folder. To use this base the file just needs to be within the templates folder, and have the following at the top of the file:
+
 `{% extends 'base.html' %}`
 
 `{% block content %}`
+
 and the following at the end:
+
 `{% endblock %}`
 
 2.) When creating a new page, it is important to add it to the urls.py and views.py. These are both in the info_site folder and you can use other pages above as templates to add your new page to the file.
@@ -29,6 +32,7 @@ and the following at the end:
 `choco install python3`
 
 `refreshenv`
+
 2.) Install other requirements
 
 `pip install -r requirements.txt`
