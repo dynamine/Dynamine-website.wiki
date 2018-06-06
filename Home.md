@@ -45,4 +45,4 @@ First you must ensure you have access to a mongodb instance.
 
 4.) Anytime you need to update the schema, run the following:
 
-`python manager.py migrate`
+`python manage.py migrate`
