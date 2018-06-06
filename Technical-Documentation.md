@@ -28,6 +28,7 @@ and the following at the end:
 
 ### To run the website locally for testing you will need to do the following:
 First you must ensure you have access to a mongodb instance.
+
 1.) Ensure python is installed
 
 `choco install python3`
